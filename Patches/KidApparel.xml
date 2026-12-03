@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- VAE sets no developmentalStageFilter, so the game's default (Adult) applies. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VAE_Headgear_Scarf" or defName="VAE_Handwear_Gloves" or defName="VAE_Footwear_Shoes" or defName="VAE_Footwear_Boots"]/apparel</xpath>
+    <value>
+      <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+    </value>
+  </Operation>
+</Patch>
