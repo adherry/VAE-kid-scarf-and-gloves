@@ -1,0 +1,8 @@
+.env
+node_modules/
+dist/
+Tests/bin/
+Tests/obj/
+.vs/
+.idea/
+*.user

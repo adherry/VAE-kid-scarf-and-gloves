@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- DevTools (SmashPhil/DevTools) in-game tests. NOT loaded in normal play: output goes to Tests/bin, and
+       tools/rwtest loads it through a temporary test-only mod:
+         ~/claude/rimworld/tools/devtools/build.sh                       (once, builds DevTools.dll)
+         dotnet build -c Release Tests/VAEKidScarfAndGloves.Tests.csproj
+         ~/claude/rimworld/tools/rwtest/rwtest.py VAE-kid-scarf-and-gloves (flag: devtools) -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>VAEKidScarfAndGloves.Tests</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <OutputPath>bin\</OutputPath>
+    <DebugType>embedded</DebugType>
+    <!-- The repo is SHA-256, which the SDK's git tasks cannot read. -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <DevToolsDll Condition="'$(DevToolsDll)' == ''">$(HOME)/claude/rimworld/tools/devtools/1.7/Assemblies/DevTools.dll</DevToolsDll>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.4977-alpha.1" ExcludeAssets="runtime" />
+    <Reference Include="DevTools" HintPath="$(DevToolsDll)" Private="false" />
+  </ItemGroup>
+</Project>
