@@ -6,6 +6,8 @@ to both. The repo is SHA-256 (GitHub supports it), so the test project turns off
 
 - `Patches/KidApparel.xml`: the whole mod. Body apparel with a worn graphic can't just be added here: it needs a
   `<wornGraphicPath>_Child` texture. Overhead/EyeCover headgear and apparel without a worn graphic don't.
+- `workshop.md`: the Workshop description. Edit this one and regenerate `workshop.bbcode` with
+  `python3 ~/claude/rimworld/tools/md2bbcode/md2bbcode.py workshop.md`.
 - `Tests/`: DevTools in-game tests, 1.7 only, never loaded in normal play.
   `dotnet build -c Release Tests/VAEKidScarfAndGloves.Tests.csproj`, then
   `python3 ~/claude/rimworld/tools/rwtest/rwtest.py <this folder> --devtools` (RimWorld closed, Steam running).
