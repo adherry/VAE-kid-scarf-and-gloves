@@ -9,10 +9,13 @@
   </supportedVersions>
   <description>Lets children wear the scarf, gloves, shoes and boots from Vanilla Apparel Expanded. Adults can still wear them too.
 
-There are no separate kid versions: children and adults share the same items. The scarf is scaled down to the child's head by the game itself, like the vanilla tuque. Gloves, shoes and boots are not drawn on pawns.
-
-Children only exist with the Biotech DLC; without it this mod has no effect.</description>
+There are no separate kid versions: children and adults share the same items. The scarf is scaled down to the child's head by the game itself, like the vanilla tuque. Gloves, shoes and boots are not drawn on pawns.</description>
   <modDependencies>
+    <li>
+      <packageId>Ludeon.RimWorld.Biotech</packageId>
+      <displayName>Biotech</displayName>
+      <steamWorkshopUrl>https://store.steampowered.com/app/1826140/RimWorld__Biotech/</steamWorkshopUrl>
+    </li>
     <li>
       <packageId>VanillaExpanded.VAPPE</packageId>
       <displayName>Vanilla Apparel Expanded</displayName>

@@ -24,9 +24,6 @@ aren't drawn on pawns, neither on adults nor on children.
 
 ## Good to know
 
-- Requires [Vanilla Apparel Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=1814987817). Load this mod
-  after it.
-- Children come with the Biotech DLC. Without Biotech, this mod does nothing.
 - Other clothes from Vanilla Apparel Expanded are unchanged.
 - Can be added to an existing save. It adds no items of its own, so it leaves nothing behind if you remove it.
 - The source code is on [GitHub](https://github.com/adherry/VAE-kid-scarf-and-gloves) (LGPL-3.0).
