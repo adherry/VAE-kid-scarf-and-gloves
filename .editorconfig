@@ -1,4 +1,5 @@
-# Editor and `dotnet format` settings, matching the existing style of this repo.
+# Editor and `dotnet format` settings, the same in all own mods:
+# 4 spaces for C#, 2 spaces for XML/csproj.
 root = true
 
 [*]
