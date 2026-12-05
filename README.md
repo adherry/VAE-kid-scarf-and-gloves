@@ -1,6 +1,6 @@
 # VAE Kid Scarf and Gloves
 
-RimWorld 1.6/1.7 mod (`adherry.VAEKidScarfAndGloves`, requires Vanilla Apparel Expanded): children can wear VAE's
+RimWorld 1.6/1.7 mod (`adherry.VAEKidScarfAndGloves`, requires Biotech and Vanilla Apparel Expanded): children can wear VAE's
 scarf, gloves, shoes and boots. Adults still can too; babies can't.
 
 It is a single XML patch (`Patches/KidApparel.xml`) that sets `developmentalStageFilter` to `Child, Adult`.
